@@ -12,6 +12,6 @@ Since **deai** is a scripting system, it really doesn't make much sense for **de
 
 | Type tag |  Type   | Example |
 |---------:|:-------:|:-------:|
-|    s:    |  string | s:A_string|
-|    i:    | integer | i:1 |
-|    f:    | float   | f:1.0 |
+|    s:    |  string | `s:A_string`|
+|    i:    | integer | `i:1` |
+|    f:    | float   | `f:1.0` |
