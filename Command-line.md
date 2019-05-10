@@ -4,7 +4,7 @@
 /path/to/deai module.method arguments...
 ```
 
-Since **deai** is a scripting system, it really doesn't make much sense for **deai** itself to handle the command switches, since all configurable aspects of **deai** can be tweaked from within the scripts. The command line arguments you pass to **deai** really is just an entry point, telling **deai** where to start executing.
+Since **deai** is a scripting system, it really doesn't make much sense for **deai** itself to handle the command switches, since all configurable aspects of **deai** can be tweaked from within the scripts. The command line arguments you pass to **deai** really is just an entry point, telling **deai** where to start the execution.
 
 `module.method` here specify a method to call after **deai** has finished loading all pre-defined modules. Usually, you would want to call `lua.load_script`, since that is the method for loading an user-defined lua script.
 
